@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yogesh Rawal | CET138 Full Stack Development ePortfolio</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex flex-column lh-sm" href="#home">
+        <span class="brand-name">Yogesh Rawal</span>
+        <span class="brand-sub">CET138 Full Stack ePortfolio</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="bi bi-list fs-2 text-light-toggle"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#fullstack">1. Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="#html-sec">2. HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="#css-sec">3. CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bootstrap-sec">4. Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="#js-sec">5. JavaScript</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <span class="badge rounded-pill badge-assignment">Assignment 1 (30%)</span>
+          <span class="badge rounded-pill badge-status">Status: Complete</span>
+          <button id="themeToggle" class="btn btn-sm btn-theme-toggle" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero-section py-5">
+    <div class="hero-bg-glow glow-1"></div>
+    <div class="hero-bg-glow glow-2"></div>
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-10 mx-auto text-center text-lg-start reveal">
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <span class="pill-tag pill-teal">CET138 ASSIGNMENT 1</span>
+            <span class="pill-tag pill-purple">JUNIOR FULL STACK DEVELOPER</span>
+          </div>
+          <h1 class="display-3 fw-extrabold hero-title mb-2">YOGESH RAWAL</h1>
+          <h2 class="h4 fw-light text-muted-custom mb-3">
+            <span id="typing-text" class="typing-cursor"></span>
+          </h2>
+          <p class="lead hero-desc mb-4">
+            Showcasing full stack web application architecture, semantic HTML, modern CSS animations,
+            responsive Bootstrap frameworks, and interactive JavaScript programming through live working examples.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="#fullstack" class="btn btn-accent btn-lg px-4">Explore Sections</a>
+            <a href="#js-sec" class="btn btn-outline-custom btn-lg px-4">View Working Examples</a>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="mini-check"><i class="bi bi-check2"></i> Responsive</span>
+            <span class="mini-check"><i class="bi bi-check2"></i> Interactive Demos</span>
+            <span class="mini-check"><i class="bi bi-check2"></i> 5 Core Modules</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Quick Overview Cards -->
+      <div class="row g-3 mt-5">
+        <div class="col-md-6 col-lg-4 reveal">
+          <a href="#fullstack" class="overview-card text-decoration-none">
+            <span class="ov-num">01. WHAT IS FULL STACK?</span>
+            <p class="mb-2">Client-server architecture, API routing, and database persistence.</p>
+            <span class="ov-chip">Architecture Simulator</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <a href="#html-sec" class="overview-card text-decoration-none">
+            <span class="ov-num">02. HTML5</span>
+            <p class="mb-2">Semantic structure, accessible forms, and clean DOM outlines.</p>
+            <span class="ov-chip">Live Form &amp; Semantic Demo</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <a href="#css-sec" class="overview-card text-decoration-none">
+            <span class="ov-num">03. CSS3</span>
+            <p class="mb-2">Flexbox, CSS Grid, responsive breakpoints, and keyframe animations.</p>
+            <span class="ov-chip">Flexbox &amp; Animation Lab</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-6 reveal">
+          <a href="#bootstrap-sec" class="overview-card text-decoration-none">
+            <span class="ov-num">04. BOOTSTRAP 5</span>
+            <p class="mb-2">Mobile-first 12-column grid, utility classes, and pre-built components.</p>
+            <span class="ov-chip">Grid &amp; Component Sandbox</span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-6 reveal">
+          <a href="#js-sec" class="overview-card text-decoration-none">
+            <span class="ov-num">05. JAVASCRIPT</span>
+            <p class="mb-2">Dynamic DOM manipulation, event listeners, state, and logic.</p>
+            <span class="ov-chip">Counter, Task &amp; API Lab</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container pb-5">
+
+    <!-- SECTION 1: FULL STACK DEVELOPMENT -->
+    <section id="fullstack" class="portfolio-section reveal">
+      <div class="section-header mb-4">
+        <span class="section-label">MODULE 01</span>
+        <h2 class="fw-bold">What is Full Stack Development?</h2>
+        <p class="text-muted-custom">
+          Full stack development is the practice of building both the <strong>front-end</strong> (what users see and interact with in the browser)
+          and the <strong>back-end</strong> (server logic, APIs, authentication, and databases) of a web application.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="info-card h-100">
+            <h5 class="fw-semibold text-teal"><i class="bi bi-window me-2"></i>Front-End (Client Side)</h5>
+            <p class="small text-muted-custom">Runs in the user's browser. Built with HTML, CSS, Bootstrap, and JavaScript to deliver responsive layouts and smooth interactivity.</p>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="info-card h-100">
+            <h5 class="fw-semibold text-purple"><i class="bi bi-server me-2"></i>Back-End (Server Side)</h5>
+            <p class="small text-muted-custom">Processes requests, enforces business rules, handles security, and exposes REST APIs using languages like Node.js, Python, or C#.</p>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="info-card h-100">
+            <h5 class="fw-semibold text-amber"><i class="bi bi-database me-2"></i>Database (Persistence)</h5>
+            <p class="small text-muted-custom">Stores and retrieves structured or document data reliably using systems like PostgreSQL, MySQL, SQLite, or MongoDB.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Request-Response Simulator -->
+      <div class="lab-card mt-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+          <div>
+            <h5 class="mb-0 fw-bold">Interactive Example: Client–Server Request Flow</h5>
+            <small class="text-muted-custom">Click a button to trace how a full stack HTTP request travels and returns a JSON response.</small>
+          </div>
+          <div class="d-flex gap-2">
+            <button class="btn btn-sm btn-accent" onclick="simulateFlow('GET')">Simulate GET /projects</button>
+            <button class="btn btn-sm btn-outline-custom" onclick="simulateFlow('POST')">Simulate POST /message</button>
+          </div>
+        </div>
+
+        <div class="flow-diagram d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 my-4">
+          <div class="flow-node" id="node-client">
+            <i class="bi bi-laptop fs-2"></i>
+            <div class="fw-semibold">Browser (Client)</div>
+            <small class="text-muted-custom">HTML / CSS / JS</small>
+          </div>
+          <div class="flow-arrow" id="arrow-1">&rarr;</div>
+          <div class="flow-node" id="node-server">
+            <i class="bi bi-cpu fs-2"></i>
+            <div class="fw-semibold">Web Server / API</div>
+            <small class="text-muted-custom">Routing &amp; Logic</small>
+          </div>
+          <div class="flow-arrow" id="arrow-2">&rarr;</div>
+          <div class="flow-node" id="node-db">
+            <i class="bi bi-database-check fs-2"></i>
+            <div class="fw-semibold">Database</div>
+            <small class="text-muted-custom">SQL / NoSQL</small>
+          </div>
+        </div>
+
+        <pre class="code-output mb-0" id="flowOutput">// Click a button above to see the step-by-step HTTP request &amp; response trace.</pre>
+        <div class="explain-box mt-3">
+          <strong>How this works:</strong> When a user interacts with the front-end, JavaScript sends an HTTP request to the server API.
+          The server validates the request, queries or updates the database, and sends back structured data (usually JSON) so the UI updates dynamically without reloading the entire page.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HTML -->
+    <section id="html-sec" class="portfolio-section reveal">
+      <div class="section-header mb-4">
+        <span class="section-label">MODULE 02</span>
+        <h2 class="fw-bold">HTML (HyperText Markup Language)</h2>
+        <p class="text-muted-custom">
+          HTML provides the semantic structure and meaning of web content using tags such as
+          <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;form&gt;</code>.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="lab-card h-100">
+            <h5 class="fw-bold mb-3">Working Example: Semantic Form &amp; Validation</h5>
+            <form id="demoHtmlForm" novalidate>
+              <div class="mb-3">
+                <label for="hName" class="form-label small fw-semibold">Full Name</label>
+                <input type="text" class="form-control custom-input" id="hName" placeholder="e.g., Yogesh Rawal" required minlength="2" />
+              </div>
+              <div class="mb-3">
+                <label for="hEmail" class="form-label small fw-semibold">Email Address</label>
+                <input type="email" class="form-control custom-input" id="hEmail" placeholder="yogesh@example.com" required />
+              </div>
+              <div class="mb-3">
+                <label for="hRole" class="form-label small fw-semibold">Target Role</label>
+                <select class="form-select custom-input" id="hRole">
+                  <option>Junior Full Stack Developer</option>
+                  <option>Front-End Developer</option>
+                  <option>Back-End Developer</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-accent btn-sm px-4">Test Form Submission</button>
+            </form>
+            <div id="htmlFormFeedback" class="mt-3 small"></div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="lab-card h-100">
+            <h5 class="fw-bold mb-2">Semantic Page Structure Code</h5>
+            <pre class="code-output">&lt;header&gt;
+  &lt;h1&gt;Yogesh Rawal Portfolio&lt;/h1&gt;
+  &lt;nav aria-label="Primary"&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;article&gt;
+    &lt;h2&gt;Featured Project&lt;/h2&gt;
+    &lt;p&gt;Accessible, SEO-friendly markup.&lt;/p&gt;
+  &lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt;&amp;copy; 2026 Yogesh Rawal&lt;/footer&gt;</pre>
+            <div class="explain-box mt-3">
+              <strong>How this works:</strong> Using semantic tags instead of generic <code>&lt;div&gt;</code> elements helps screen readers navigate the page,
+              improves search engine indexing, and pairs with native HTML5 attributes (<code>required</code>, <code>type="email"</code>) for built-in validation.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CSS -->
+    <section id="css-sec" class="portfolio-section reveal">
+      <div class="section-header mb-4">
+        <span class="section-label">MODULE 03</span>
+        <h2 class="fw-bold">CSS (Cascading Style Sheets)</h2>
+        <p class="text-muted-custom">
+          CSS controls the visual presentation of HTML—including layout systems (Flexbox and Grid), typography,
+          color variables, transitions, and keyframe animations.
+        </p>
+      </div>
+
+      <div class="lab-card">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5">
+            <h5 class="fw-bold mb-3">Interactive Flexbox &amp; Animation Lab</h5>
+            <div class="mb-3">
+              <label for="flexJustify" class="form-label small fw-semibold">justify-content</label>
+              <select id="flexJustify" class="form-select custom-input">
+                <option value="flex-start">flex-start</option>
+                <option value="center" selected>center</option>
+                <option value="space-between">space-between</option>
+                <option value="space-around">space-around</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="flexGap" class="form-label small fw-semibold">gap: <span id="gapVal">16</span>px</label>
+              <input type="range" id="flexGap" class="form-range" min="4" max="40" value="16" />
+            </div>
+            <div class="form-check form-switch mb-3">
+              <input class="form-check-input" type="checkbox" id="toggleAnim" checked />
+              <label class="form-check-label small" for="toggleAnim">Enable Keyframe Pulse Animation</label>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div id="flexPlayground" class="flex-playground">
+              <div class="demo-box box-1 animated-box">1</div>
+              <div class="demo-box box-2 animated-box">2</div>
+              <div class="demo-box box-3 animated-box">3</div>
+            </div>
+            <pre class="code-output mt-3 mb-0" id="cssCodePreview">.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}</pre>
+          </div>
+        </div>
+        <div class="explain-box mt-3">
+          <strong>How this works:</strong> Changing the controls updates CSS properties directly on the container.
+          Flexbox aligns items cleanly along one axis, while <code>@keyframes</code> animations smoothly interpolate transforms and shadows for a polished UI.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: BOOTSTRAP -->
+    <section id="bootstrap-sec" class="portfolio-section reveal">
+      <div class="section-header mb-4">
+        <span class="section-label">MODULE 04</span>
+        <h2 class="fw-bold">Bootstrap Framework</h2>
+        <p class="text-muted-custom">
+          Bootstrap 5 is a mobile-first front-end framework featuring a 12-column responsive grid system,
+          utility classes, and accessible pre-built UI components.
+        </p>
+      </div>
+
+      <div class="lab-card">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+          <h5 class="fw-bold mb-0">Live Responsive Grid Sandbox</h5>
+          <div class="btn-group btn-group-sm" role="group">
+            <button class="btn btn-outline-custom" onclick="setGridCols(12)">1 Col (col-12)</button>
+            <button class="btn btn-outline-custom active" onclick="setGridCols(6)">2 Cols (col-6)</button>
+            <button class="btn btn-outline-custom" onclick="setGridCols(4)">3 Cols (col-4)</button>
+            <button class="btn btn-outline-custom" onclick="setGridCols(3)">4 Cols (col-3)</button>
+          </div>
+        </div>
+
+        <div class="row g-3" id="bsGridDemo">
+          <div class="col-6 bs-item"><div class="bs-cell">Column A</div></div>
+          <div class="col-6 bs-item"><div class="bs-cell">Column B</div></div>
+          <div class="col-6 bs-item"><div class="bs-cell">Column C</div></div>
+          <div class="col-6 bs-item"><div class="bs-cell">Column D</div></div>
+        </div>
+
+        <div class="mt-4 d-flex flex-wrap align-items-center gap-3">
+          <button type="button" class="btn btn-accent btn-sm" data-bs-toggle="modal" data-bs-target="#bsDemoModal">
+            <i class="bi bi-window-stack me-1"></i> Open Bootstrap Modal Demo
+          </button>
+          <span class="badge bg-success-subtle text-success-emphasis px-3 py-2">Responsive Utility Badge</span>
+        </div>
+
+        <div class="explain-box mt-3">
+          <strong>How this works:</strong> Bootstrap divides every <code>.row</code> into 12 equal tracks.
+          Switching between <code>col-12</code>, <code>col-6</code>, <code>col-4</code>, and <code>col-3</code> demonstrates how layouts adapt seamlessly across mobile, tablet, and desktop screens.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: JAVASCRIPT -->
+    <section id="js-sec" class="portfolio-section reveal">
+      <div class="section-header mb-4">
+        <span class="section-label">MODULE 05</span>
+        <h2 class="fw-bold">JavaScript</h2>
+        <p class="text-muted-custom">
+          JavaScript powers client-side interactivity—listening to user events, managing application state,
+          manipulating the DOM, and validating data in real time.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Counter Demo -->
+        <div class="col-lg-5">
+          <div class="lab-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <h5 class="fw-bold mb-2">Interactive Counter &amp; State</h5>
+              <p class="small text-muted-custom">Updates the DOM instantly without refreshing the page.</p>
+              <div class="counter-display my-4 text-center">
+                <span id="counterVal" class="display-3 fw-bold text-teal">0</span>
+              </div>
+              <div class="d-flex justify-content-center gap-2">
+                <button class="btn btn-outline-custom px-3" id="btnDec"><i class="bi bi-dash-lg"></i></button>
+                <button class="btn btn-outline-custom px-3" id="btnReset">Reset</button>
+                <button class="btn btn-accent px-3" id="btnInc"><i class="bi bi-plus-lg"></i></button>
+              </div>
+            </div>
+            <div class="explain-box mt-4">
+              <strong>How this works:</strong> Event listeners capture button clicks, mutate a JavaScript state variable, and update <code>textContent</code> in the DOM.
+            </div>
+          </div>
+        </div>
+
+        <!-- Mini Task Manager -->
+        <div class="col-lg-7">
+          <div class="lab-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <h5 class="fw-bold mb-2">Dynamic Task Manager (CRUD in DOM)</h5>
+              <p class="small text-muted-custom">Add, mark complete, or remove study tasks dynamically.</p>
+              <div class="input-group mb-3">
+                <input type="text" id="taskInput" class="form-control custom-input" placeholder="Add a new task (e.g., Practice CSS Grid)..." />
+                <button class="btn btn-accent" id="addTaskBtn">Add Task</button>
+              </div>
+              <ul class="list-group list-group-flush custom-task-list" id="taskList"></ul>
+            </div>
+            <div class="explain-box mt-4">
+              <strong>How this works:</strong> New tasks are stored in an array, rendered into <code>&lt;li&gt;</code> elements with JavaScript, and persisted locally using <code>localStorage</code>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bootstrap Modal Demo -->
+  <div class="modal fade" id="bsDemoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold">Bootstrap 5 Modal Component</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-muted-custom">
+          This interactive dialog is powered by Bootstrap's built-in JavaScript plugin and triggered using only <code>data-bs-toggle="modal"</code> attributes—no custom modal logic required!
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-accent btn-sm px-4" data-bs-dismiss="modal">Got it</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small text-muted-custom">
+        &copy; 2026 <strong class="text-light-toggle">Yogesh Rawal</strong> &bull; CET138 Full Stack Development Assignment 1
+      </div>
+      <div class="small text-muted-custom">
+        Built with HTML5, CSS3, Bootstrap 5 &amp; JavaScript
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="./script.js"></script>
+</body>
+</html>
